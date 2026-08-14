@@ -115,6 +115,45 @@ LoginUser:5
 is Shutdown Mode is available?true
 After removing Restart :[Normal Mode, sleeping Mode, Restart Mode, Shutdown Mode, null]
 After adding All Programming install Mode:[Normal Mode, sleeping Mode, Restart Mode, Shutdown Mode, null, All Programming install Mode]
+package VectorCollectionsPractise;
+
+import java.util.Vector;
+
+//Task No:4.
+//In banking system, store transaction records safely when multiple operations happen simultaneously.
+public class BankingTask4 {
+public static void main(String[] args) {
+	Vector<String>b=new Vector<>();
+	b.add("A/C Transaction");
+	b.add("CreditCard Transction");
+	b.add("Cardswipping Transction");
+	b.add("CashDeposit Transction");
+    b.add(null);
+//Display all patients.		
+	System.out.println("Transction:"+b);
+//Access using index.
+	System.out.println("Transction 2:"+b.get(3));
+//Number of patients.
+	System.out.println("Transction:"+b.size());
+//check patients.
+	System.out.println("is Upi is available?"+b.contains("Upi"));
+//Remove patient.
+	b.remove("Creditcard Tranction");
+	System.out.println("After removing Creditcard Transction :"+b);
+//Add another patient.
+	b.add("Debitcard Transction");
+	System.out.println("After adding Debitcard Transction:"+b);
+	
+
+	}
+
+}
+(OUTPUT)=>Transction:[A/C Transaction, CreditCard Transction, Cardswipping Transction, CashDeposit Transction, null]
+Transction 2:CashDeposit Transction
+Transction:5
+is Upi is available?false
+After removing Creditcard Transction :[A/C Transaction, CreditCard Transction, Cardswipping Transction, CashDeposit Transction, null]
+After adding Debitcard Transction:[A/C Transaction, CreditCard Transction, Cardswipping Transction, CashDeposit Transction, null, Debitcard Transction]
 
 
 	

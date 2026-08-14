@@ -154,6 +154,47 @@ Transction:5
 is Upi is available?false
 After removing Creditcard Transction :[A/C Transaction, CreditCard Transction, Cardswipping Transction, CashDeposit Transction, null]
 After adding Debitcard Transction:[A/C Transaction, CreditCard Transction, Cardswipping Transction, CashDeposit Transction, null, Debitcard Transction]
+package VectorCollectionsPractise;
+
+import java.util.Vector;
+
+//Task No:5.
+//In multiplayer games, manage shared data like scores or events across multiple players safely.
+public class Gametask5 {
+
+	public static void main(String[] args) {
+		Vector<String>m=new Vector<>();
+		m.add("Sachin Tendulkar");
+		m.add("M.S Dhoni");
+		m.add("Virat Kohli");
+		m.add("Ravichandran Aswin");
+	    m.add(null);
+	//Display all patients.		
+		System.out.println("Multiplayer games:"+m);
+	//Access using index.
+		System.out.println("Multiplayer games 2:"+m.get(1));
+	//Number of patients.
+		System.out.println("Multiplayer games :"+m.size());
+	//check patients.
+		System.out.println("is Shewah is available?"+m.contains("Shewah"));
+	//Remove patient.
+		m.remove("Sachin Tendulkar");
+		System.out.println("After removing Sachin Tendulkar :"+m);
+	//Add another patient.
+		m.add("Kabil Dev");
+		System.out.println("After adding Kabil Dev:"+m);
+		
+	
+
+	}
+
+}
+(OUTPUT)=>Multiplayer games:[Sachin Tendulkar, M.S Dhoni, Virat Kohli, Ravichandran Aswin, null]
+Multiplayer games 2:M.S Dhoni
+Multiplayer games :5
+is Shewah is available?false
+After removing Sachin Tendulkar :[M.S Dhoni, Virat Kohli, Ravichandran Aswin, null]
+After adding Kabil Dev:[M.S Dhoni, Virat Kohli, Ravichandran Aswin, null, Kabil Dev].
 
 
 	

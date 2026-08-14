@@ -37,5 +37,50 @@ Chatmessage:6
 is enna pandra is available?true
 After removing Ranjith:[Hi, Hello, enna pandra, enga pora, goodnight, null]
 After adding Goodmorning:[Hi, Hello, enna pandra, enga pora, goodnight, null, Goodmorning]
+package VectorCollectionsPractise;
+
+import java.util.Vector;
+
+//Task NO:2.
+//In ticket booking, manage bookings where multiple users access the system concurrently.
+public class TicketBooktask2 {
+public static void main(String[] args) {
+	Vector<String>T=new Vector<>();
+	T.add("Normal Booking");
+	T.add("Taktkal Booking");
+	T.add("Reserved Booking");
+	T.add("AC Coach Booking");
+
+	T.add(null);
+//Display all patients.		
+	System.out.println("TicketBooking:"+T);
+//Access using index.
+	System.out.println("TicketBooking index 2:"+T.get(2));
+//Number of patients.
+	System.out.println("TicketBooking:"+T.size());
+//check patients.
+	System.out.println("is Reserved Booking is available?"+T.contains("Reserved Booking"));
+//Remove patient.
+	T.remove("Taktkal Booking");
+	System.out.println("After removing Taktkal :"+T);
+//Add another patient.
+	T.add("All TicketBooking Available");
+	System.out.println("After adding All TicketBooking Available:"+T);
+
+	}
+
+}
+(OUTPUT)-=>
+TicketBooking:[Normal Booking, Taktkal Booking, Reserved Booking, AC Coach Booking, null]
+TicketBooking index 2:Reserved Booking
+TicketBooking:5
+is Reserved Booking is available?true
+After removing Taktkal :[Normal Booking, Reserved Booking, AC Coach Booking, null]
+After adding All TicketBooking Available:[Normal Booking, Reserved Booking, AC Coach Booking, null, All TicketBooking Available]
+
+
+	
+
+
 
 

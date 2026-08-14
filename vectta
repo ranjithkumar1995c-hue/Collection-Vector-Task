@@ -1,1 +1,41 @@
+package VectorCollectionsPractise;
+
+import java.util.Vector;
+
+//Task 1.
+//In a chat application, store messages where multiple users send messages at the same time safely.
+public class Chattask1 {
+public static void main(String[] args) {
+	Vector<String>c=new Vector<>();
+	c.add("Hi");
+	c.add("Hello");
+	c.add("enna pandra");
+	c.add("enga pora");
+	c.add("goodnight");
+	c.add(null);
+//Display all patients.		
+	System.out.println("Chatmessage:"+c);
+//Access using index.
+	System.out.println("Chatmessage index 2:"+c.get(2));
+//Number of patients.
+	System.out.println("Chatmessage:"+c.size());
+//check patients.
+	System.out.println("is enna pandra is available?"+c.contains("enna pandra"));
+//Remove patient.
+	c.remove("engapora");
+	System.out.println("After removing Ranjith:"+c);
+//Add another patient.
+	c.add("Goodmorning");
+	System.out.println("After adding Goodmorning:"+c);
+
+	}
+
+}
+(OUTPUT)=>Chatmessage:[Hi, Hello, enna pandra, enga pora, goodnight, null]
+Chatmessage index 2:enna pandra
+Chatmessage:6
+is enna pandra is available?true
+After removing Ranjith:[Hi, Hello, enna pandra, enga pora, goodnight, null]
+After adding Goodmorning:[Hi, Hello, enna pandra, enga pora, goodnight, null, Goodmorning]
+
 
